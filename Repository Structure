@@ -1,0 +1,30 @@
+pulseboard/
+├── backend/
+│   ├── src/
+│   │   ├── config/
+│   │   │   └── db.js
+│   │   ├── middleware/
+│   │   │   └── auth.js
+│   │   ├── routes/
+│   │   │   ├── authRoutes.js
+│   │   │   ├── standupRoutes.js
+│   │   │   └── blockerRoutes.js
+│   │   └── server.js
+│   ├── sql/
+│   │   └── schema.sql
+│   ├── .env.example
+│   └── package.json
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── KanbanBoard.jsx
+│   │   │   └── StandupModal.jsx
+│   │   ├── pages/
+│   │   │   └── Dashboard.jsx
+│   │   ├── services/
+│   │   │   └── api.js
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   ├── package.json
+│   └── vite.config.js
+└── README.md
